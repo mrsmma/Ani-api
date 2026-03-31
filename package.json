@@ -9,7 +9,9 @@
     "dev": "tsx watch src/server.ts",
     "build": "tsc -p tsconfig.json",
     "lint": "tsc",
-    "commit": "cz"
+    "commit": "cz",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "repository": {
     "type": "git",
@@ -36,7 +38,6 @@
       "@semantic-release/github"
     ]
   },
-
   "author": "middlegear",
   "license": "MIT",
   "bugs": {
@@ -52,7 +53,8 @@
     "prettier": "^3.8.1",
     "semantic-release": "^25.0.3",
     "tsx": "^4.21.0",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "wrangler": "^4.79.0"
   },
   "dependencies": {
     "@fastify/cors": "^11.2.0",
